@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "vincepivsky",
+    "section": "",
+    "text": "Artificial Intelligence Depreciate Education\n\n\n\nai\n\neducation\n\n\n\n\n\n\n\n\n\nDec 13, 2026\n\n\nVince Pivsky\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/artificial-intelligence-depreciate-education/index.html",
+    "href": "posts/artificial-intelligence-depreciate-education/index.html",
+    "title": "Artificial Intelligence Depreciate Education",
+    "section": "",
+    "text": "AI started to write academic papers; why your name still on the paper if it was 97.5% written by AI? You can rephrase what AI wrote but still all research have been done by AI so there is no need to include names of students in preambular instead of everyone should use name of the AI agent and the “promt” they have been used to generate it. The AI commissions that checking your paper on AI usage percentage is a total “nothingburger” if AI rephrasing itself and checking the references quotations there is no chance to prove that it is AI generated.\nEveryone is able to write the Nuclear Physics thesis if they have access to Claude, ChatGPT or other LLM that will explain it to them. However, if you say that defense dot the i’s and cross the t’s in this context, I would partly agree with you some students really can’t say anything about the topic and answer the questions even if they were learning hard with LLM the tough question with big chance will fail them."
+  }
+]

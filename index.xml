@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Vince Pivsky</title>
+<link>https://vincepivsky.github.io/</link>
+<atom:link href="https://vincepivsky.github.io/index.xml" rel="self" type="application/rss+xml"/>
+<description>A blog built with Quarto</description>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Artificial Intelligence Depreciate Education</title>
+  <dc:creator>Vince Pivsky</dc:creator>
+  <link>https://vincepivsky.github.io/posts/artificial-intelligence-depreciate-education/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>AI started to write academic papers; why your name still on the paper if it was 97.5% written by AI? You can rephrase what AI wrote but still all research have been done by AI so there is no need to include names of students in preambular instead of everyone should use name of the AI agent and the “promt” they have been used to generate it. The AI commissions that checking your paper on AI usage percentage is a total “nothingburger” if AI rephrasing itself and checking the references quotations there is no chance to prove that it is AI generated.</p>
+<p>Everyone is able to write the Nuclear Physics thesis if they have access to Claude, ChatGPT or other LLM that will explain it to them. However, if you say that defense dot the i’s and cross the t’s in this context, I would partly agree with you some students really can’t say anything about the topic and answer the questions even if they were learning hard with LLM the tough question with big chance will fail them.</p>
+
+
+
+ ]]></description>
+  <category>ai</category>
+  <category>education</category>
+  <guid>https://vincepivsky.github.io/posts/artificial-intelligence-depreciate-education/</guid>
+  <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://vincepivsky.github.io/posts/artificial-intelligence-depreciate-education/image.jpg" medium="image" type="image/jpeg"/>
+</item>
+</channel>
+</rss>
